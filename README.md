@@ -28,7 +28,7 @@ const deepaksriram = {
   location:   "Erode, Tamil Nadu, India",
   education:  "B.Tech Information Technology @ Nandha Engineering College",
   experience: "Software Developer Intern @ iGen Services and Solutions (May–Aug 2026)",
-  stack:      ["React", "Node.js", "Express", "PostgreSQL", "MySQL"],
+  stack:      ["TypeScript", "React", "React Native", "Expo", "Node.js", "Express", "PostgreSQL", "MySQL"],
   learning:   ["Advanced DSA", "Flutter"],
   openTo:     ["Internships", "Collaborative projects", "Learning opportunities"],
   interests:  ["Innovative projects", "Team collaboration", "Team management"],
@@ -58,7 +58,7 @@ const deepaksriram = {
     <td align="center" width="25%" valign="top">
       <h3>📱</h3>
       <b>Mobile Development</b><br>
-      <sub>Exploring Flutter for cross-platform applications.</sub>
+      <sub>Shipping Android and iOS apps with React Native, Expo and Capacitor.</sub>
     </td>
   </tr>
 </table>
@@ -72,7 +72,7 @@ const deepaksriram = {
 | When | What | Where |
 |:-----|:-----|:------|
 | **May – Aug 2026** | Software Developer Intern | iGen Services and Solutions Pvt. Ltd., Erode |
-| **Present** | B.Tech, Information Technology | Nandha Engineering College, Erode | |
+| **Present** | B.Tech, Information Technology | Nandha Engineering College, Erode |
 
 </div>
 
@@ -84,7 +84,8 @@ const deepaksriram = {
 
 | Area | Technologies |
 |:--|:--|
-| **Frontend** | <img src="https://skillicons.dev/icons?i=react,js,ts,tailwind,html,css&perline=7" alt="React, JavaScript, TypeScript,Tailwind CSS, HTML, CSS"> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,ts,js,vite,tailwind,materialui,html,css&perline=8" alt="React, TypeScript, JavaScript, Vite, Tailwind CSS, Material UI, HTML, CSS"> |
+| **Mobile** | <img src="https://skillicons.dev/icons?i=react,androidstudio&perline=2" alt="React Native, Android"><br><sub>React Native · Expo · Capacitor</sub> |
 | **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,python,java,c&perline=5" alt="Node.js, Express, Python, Java, C"> |
 | **Databases** | <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&perline=3" alt="MySQL, PostgreSQL, MongoDB"> |
 | **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,pycharm,eclipse,netlify&perline=8" alt="Git, GitHub, VS Code, Figma, Postman, PyCharm, Eclipse, Netlify"><img src="assets/render.svg" width="56" height="48" alt="Render"> |
@@ -102,28 +103,87 @@ const deepaksriram = {
 <tr>
 <td width="30%" valign="top">
 
-#### 🏥 Digitalized Patients Management System
-**Physiotherapy Hospital**
+#### 🏥 SAAI Physiotherapy Clinic App
+**Clinic management · Android + Web**
 
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,postgres&perline=4" alt="React, Node.js, Express, PostgreSQL"><br>
-<sub>+ PDF reports</sub>
+<img src="https://skillicons.dev/icons?i=react,ts,vite,tailwind,androidstudio,nodejs,express,postgres&perline=4" alt="React, TypeScript, Vite, Tailwind CSS, Android, Node.js, Express, PostgreSQL"><br>
+<sub>+ Capacitor (Android) · PDF reports</sub>
+
+<a href="https://play.google.com/store/apps/details?id=com.saai.physiotherapy"><img src="https://img.shields.io/badge/Google%20Play-1a1b27?style=for-the-badge&logo=googleplay&logoColor=7aa2f7" alt="Get SAAI Physiotherapy on Google Play"></a>
 
 </td>
 <td valign="top">
 
-**Features**
-- Complete patient registration and profile management
-- Treatment plan creation and progress tracking
-- Billing and invoice generation with payment tracking
-- Therapist performance analytics and workload management
-- Real-time appointment notifications
-- Prescription management and downloadable reports
-- Role-based access control (Admin, Doctor, Therapist)
+A mobile-first clinic management app for SAAI Physiotherapy, built mainly for Android, with a web version kept alongside it.
 
-**Impact**
-- Reduced patient management overhead by 60%
-- Enabled seamless therapist-patient communication
-- Automated billing reduced processing time by 80%
+**Features**
+- Patient registration
+- Doctor and therapist assessments: ROM, muscle power, neurological and cardiovascular exams
+- Treatment plans
+- Follow-up and payment tracking
+- PDF evaluation reports
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="30%" valign="top">
+
+#### 📚 Vinaa
+**Exam prep · Android + iOS**
+
+<img src="https://skillicons.dev/icons?i=react,ts,nodejs,express,postgres&perline=5" alt="React Native, TypeScript, Node.js, Express, PostgreSQL"><br>
+<sub>+ React Native · Expo Router · TanStack Query · Zustand</sub>
+
+<a href="https://play.google.com/store/apps/details?id=com.greenink.vinaa"><img src="https://img.shields.io/badge/Google%20Play-1a1b27?style=for-the-badge&logo=googleplay&logoColor=7aa2f7" alt="Get Vinaa on Google Play"></a>
+
+</td>
+<td valign="top">
+
+A mobile exam-prep app for competitive and TET aspirants.
+
+**For students**
+- MCQ and fill-in-the-blank tests, with an error book for reviewing mistakes
+- Study plans and revision schedules
+- Rank and test analytics
+- Current affairs and learning games
+- In-app purchase of courses and test bundles
+
+**Admin panel**
+- Manage courses, questions, test bundles, batches, coupons, banners, purchases and students
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="30%" valign="top">
+
+#### 🧑‍💼 iGEN Talent Acquisition App
+**Recruitment tracking · Web**
+
+<img src="https://skillicons.dev/icons?i=react,ts,vite,materialui,nodejs,express,postgres&perline=4" alt="React, TypeScript, Vite, Material UI, Node.js, Express, PostgreSQL"><br>
+<sub>+ Framer Motion · JWT auth · Google Drive</sub>
+
+<a href="https://ta.igenss.com/login"><img src="https://img.shields.io/badge/Live%20App-1a1b27?style=for-the-badge&logo=googlechrome&logoColor=7aa2f7" alt="Open the iGEN Talent Acquisition app"></a>
+
+</td>
+<td valign="top">
+
+A web app for iGEN's recruitment team to track candidates from first contact through to joining.
+
+**Features**
+- Candidates and resumes, with resumes stored in Google Drive
+- Client companies and their hiring pipelines
+- Interview scheduling on a calendar
+- Moving candidates through each pipeline stage
+- Activity dashboard
+- Archiving of joined candidates to GreyHR
+- Notes, notifications and a per-candidate history timeline
+- Global search and Excel import/export
 
 </td>
 </tr>

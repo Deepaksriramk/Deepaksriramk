@@ -5,11 +5,17 @@ on:
     branches:
       - main
   schedule:
-    - cron: "*/15 * * * *"
+    # The contribution graph only changes daily; GitHub drops most
+    # high-frequency scheduled runs anyway.
+    - cron: "0 0 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: snake-output
+  cancel-in-progress: true
 
 jobs:
   generate:
@@ -31,3 +37,4 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_branch: output
           publish_dir: ./dist
+          force_orphan: true
