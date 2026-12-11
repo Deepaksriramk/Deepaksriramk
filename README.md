@@ -23,20 +23,9 @@ I love building innovative, scalable solutions that solve real-world problems.<b
 Always learning, constantly growing, and open to exciting collaborations!
 </p>
 
-```ts
-const deepaksriram = {
-  name:       "Deepaksriram K",
-  role:       "Full Stack Developer",
-  location:   "Erode, Tamil Nadu, India",
-  education:  "B.Tech Information Technology @ Nandha Engineering College",
-  experience: "Software Developer Intern @ iGen Services and Solutions (May–Aug 2026)",
-  stack:      ["TypeScript", "React", "React Native", "Expo", "Node.js", "Express", "PostgreSQL", "MySQL"],
-  learning:   ["Advanced DSA", "Flutter"],
-  openTo:     ["Internships", "Collaborative projects", "Learning opportunities"],
-  interests:  ["Innovative projects", "Team collaboration", "Team management"],
-  goal:       "Ship impactful projects and keep a clean academic record",
-};
-```
+<p align="center">
+<img src="assets/profile.svg" width="100%" alt="deepaksriram.ts: name Deepaksriram K; role Full Stack Developer; location Erode, Tamil Nadu, India; education B.Tech Information Technology at Nandha Engineering College; experience Software Developer Intern at iGen Services and Solutions (May–Aug 2026); stack TypeScript, React, React Native, Expo, Node.js, Express, PostgreSQL, MySQL; learning Advanced DSA, Flutter; open to internships, collaborative projects and learning opportunities; goal: ship impactful projects and keep a clean academic record.">
+</p>
 
 <br>
 
