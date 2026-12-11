@@ -3,12 +3,12 @@
 </p>
 
 <p align="center">
-<a href="https://linkedin.com/in/deepaksriramk1904"><img src="https://img.shields.io/badge/LinkedIn-0f172a?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTYgOGE2IDYgMCAwIDEgNiA2djdoLTR2LTdhMiAyIDAgMCAwLTItMiAyIDIgMCAwIDAtMiAydjdoLTR2LTdhNiA2IDAgMCAxIDYtNnoiLz48cmVjdCB4PSIyIiB5PSI5IiB3aWR0aD0iNCIgaGVpZ2h0PSIxMiIvPjxjaXJjbGUgY3g9IjQiIGN5PSI0IiByPSIyIi8%2BPC9zdmc%2B" alt="LinkedIn"></a>
-<a href="https://github.com/Deepaksriramk"><img src="https://img.shields.io/badge/GitHub-0f172a?style=for-the-badge&logo=github&logoColor=38bdf8" alt="GitHub"></a>
-<a href="https://leetcode.com/u/Deepaksriram/"><img src="https://img.shields.io/badge/LeetCode-0f172a?style=for-the-badge&logo=leetcode&logoColor=38bdf8" alt="LeetCode"></a>
-<a href="https://www.hackerrank.com/profile/sriram934596"><img src="https://img.shields.io/badge/HackerRank-0f172a?style=for-the-badge&logo=hackerrank&logoColor=38bdf8" alt="HackerRank"></a>
-<a href="https://x.com/SriRamKD1904"><img src="https://img.shields.io/badge/X-0f172a?style=for-the-badge&logo=x&logoColor=38bdf8" alt="X"></a>
-<a href="mailto:sriram934596@gmail.com"><img src="https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email"></a>
+<a href="https://linkedin.com/in/deepaksriramk1904"><img src="https://img.shields.io/badge/LinkedIn-10224a?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNGNjOWZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTYgOGE2IDYgMCAwIDEgNiA2djdoLTR2LTdhMiAyIDAgMCAwLTItMiAyIDIgMCAwIDAtMiAydjdoLTR2LTdhNiA2IDAgMCAxIDYtNnoiLz48cmVjdCB4PSIyIiB5PSI5IiB3aWR0aD0iNCIgaGVpZ2h0PSIxMiIvPjxjaXJjbGUgY3g9IjQiIGN5PSI0IiByPSIyIi8%2BPC9zdmc%2B" alt="LinkedIn"></a>
+<a href="https://github.com/Deepaksriramk"><img src="https://img.shields.io/badge/GitHub-10224a?style=for-the-badge&logo=github&logoColor=4cc9ff" alt="GitHub"></a>
+<a href="https://leetcode.com/u/Deepaksriram/"><img src="https://img.shields.io/badge/LeetCode-10224a?style=for-the-badge&logo=leetcode&logoColor=4cc9ff" alt="LeetCode"></a>
+<a href="https://www.hackerrank.com/profile/sriram934596"><img src="https://img.shields.io/badge/HackerRank-10224a?style=for-the-badge&logo=hackerrank&logoColor=4cc9ff" alt="HackerRank"></a>
+<a href="https://x.com/SriRamKD1904"><img src="https://img.shields.io/badge/X-10224a?style=for-the-badge&logo=x&logoColor=4cc9ff" alt="X"></a>
+<a href="mailto:sriram934596@gmail.com"><img src="https://img.shields.io/badge/Email-10224a?style=for-the-badge&logo=gmail&logoColor=4cc9ff" alt="Email"></a>
 </p>
 
 <img src="assets/divider.svg" width="100%" alt="">
@@ -81,7 +81,7 @@ const deepaksriram = {
 <img src="https://skillicons.dev/icons?i=react,ts,vite,materialui,nodejs,express,postgres&perline=4" alt="React, TypeScript, Vite, Material UI, Node.js, Express, PostgreSQL"><br>
 <sub>+ Framer Motion · JWT auth · Google Drive</sub>
 
-<a href="https://ta.igenss.com/login"><img src="https://img.shields.io/badge/Live%20App-0f172a?style=for-the-badge&logo=googlechrome&logoColor=38bdf8" alt="Open the iGEN Talent Acquisition app"></a>
+<a href="https://ta.igenss.com/login"><img src="https://img.shields.io/badge/Live%20App-10224a?style=for-the-badge&logo=googlechrome&logoColor=4cc9ff" alt="Open the iGEN Talent Acquisition app"></a>
 
 </td>
 <td valign="top">
@@ -148,7 +148,7 @@ Currently pursuing a B.Tech in Information Technology.
 <img src="https://skillicons.dev/icons?i=react,ts,vite,tailwind,androidstudio,nodejs,express,postgres&perline=4" alt="React, TypeScript, Vite, Tailwind CSS, Android, Node.js, Express, PostgreSQL"><br>
 <sub>+ Capacitor (Android) · PDF reports</sub>
 
-<a href="https://play.google.com/store/apps/details?id=com.saai.physiotherapy"><img src="https://img.shields.io/badge/Google%20Play-0f172a?style=for-the-badge&logo=googleplay&logoColor=38bdf8" alt="Get SAAI Physiotherapy on Google Play"></a>
+<a href="https://play.google.com/store/apps/details?id=com.saai.physiotherapy"><img src="https://img.shields.io/badge/Google%20Play-10224a?style=for-the-badge&logo=googleplay&logoColor=4cc9ff" alt="Get SAAI Physiotherapy on Google Play"></a>
 
 </td>
 <td valign="top">
@@ -176,7 +176,7 @@ A mobile-first clinic management app for SAAI Physiotherapy, built mainly for An
 <img src="https://skillicons.dev/icons?i=react,ts,nodejs,express,postgres&perline=5" alt="React Native, TypeScript, Node.js, Express, PostgreSQL"><br>
 <sub>+ React Native · Expo Router · TanStack Query · Zustand</sub>
 
-<a href="https://play.google.com/store/apps/details?id=com.greenink.vinaa"><img src="https://img.shields.io/badge/Google%20Play-0f172a?style=for-the-badge&logo=googleplay&logoColor=38bdf8" alt="Get Vinaa on Google Play"></a>
+<a href="https://play.google.com/store/apps/details?id=com.greenink.vinaa"><img src="https://img.shields.io/badge/Google%20Play-10224a?style=for-the-badge&logo=googleplay&logoColor=4cc9ff" alt="Get Vinaa on Google Play"></a>
 
 </td>
 <td valign="top">
@@ -254,7 +254,7 @@ A mobile exam-prep app for competitive and TET aspirants.
 <img src="assets/headers/05-activity.svg" width="100%" alt="05 · Coding Activity">
 
 <p align="center">
-  <a href="https://leetcode.com/u/Deepaksriram/"><img src="https://leetcard.jacoblin.cool/Deepaksriram?font=Space%20Grotesk&ext=contest&colors=0f172a,172554,e2e8f0,94a3b8,38bdf8,7dd3fc,38bdf8,818cf8" alt="LeetCode: contest rating, highest rating, ranking, and contest rating history with important dates" width="48%"></a>
+  <a href="https://leetcode.com/u/Deepaksriram/"><img src="https://leetcard.jacoblin.cool/Deepaksriram?font=Space%20Grotesk&ext=contest&colors=10224a,1d3b7a,f1f5f9,b4c2d6,4cc9ff,67e8f9,4cc9ff,8b9cff" alt="LeetCode: contest rating, highest rating, ranking, and contest rating history with important dates" width="48%"></a>
 </p>
 
 <p align="center">
@@ -272,11 +272,11 @@ A mobile exam-prep app for competitive and TET aspirants.
 <img src="assets/headers/06-connect.svg" width="100%" alt="06 · Let's Connect">
 
 <p align="center">
-  <a href="https://github.com/Deepaksriramk/Deepaksriramk/raw/main/Deepaksriram.pdf"><img src="https://img.shields.io/badge/Download%20Resume-0f172a?style=for-the-badge&logo=readme&logoColor=38bdf8" alt="Download resume (PDF)"></a>
+  <a href="https://github.com/Deepaksriramk/Deepaksriramk/raw/main/Deepaksriram.pdf"><img src="https://img.shields.io/badge/Download%20Resume-10224a?style=for-the-badge&logo=readme&logoColor=4cc9ff" alt="Download resume (PDF)"></a>
 </p>
 
 <p align="center">
-  <a href="mailto:sriram934596@gmail.com"><img src="https://img.shields.io/badge/LET'S%20BUILD%20TOGETHER-sriram934596%40gmail.com-0f172a?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email Deepaksriram K"></a>
+  <a href="mailto:sriram934596@gmail.com"><img src="https://img.shields.io/badge/LET'S%20BUILD%20TOGETHER-sriram934596%40gmail.com-10224a?style=for-the-badge&logo=gmail&logoColor=4cc9ff" alt="Email Deepaksriram K"></a>
 </p>
 
 <img src="assets/divider.svg" width="100%" alt="">
