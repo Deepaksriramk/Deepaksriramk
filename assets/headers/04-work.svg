@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 96" width="1200" height="96" role="img" aria-label="Featured Work">
+  <title>Featured Work</title>
+  <defs>
+    <linearGradient id="hb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1020"/><stop offset=".6" stop-color="#0f172a"/><stop offset="1" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="hl" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/><stop offset=".5" stop-color="#818cf8"/><stop offset="1" stop-color="#7dd3fc" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="hk" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M16 9Q16 4 19.5 7.5L24.5 12.5Q28 16 24.5 19.5L19.5 24.5Q16 28 12.5 24.5L7.5 19.5Q4 16 7.5 12.5Z" fill="none" stroke="#38bdf8" stroke-opacity="0.072" stroke-width="1.2"/><circle cx="16" cy="16" r="1.8" fill="#e2e8f0" fill-opacity="0.160"/><circle cx="0" cy="0" r="1.3" fill="#e2e8f0" fill-opacity="0.096"/><circle cx="32" cy="0" r="1.3" fill="#e2e8f0" fill-opacity="0.096"/><circle cx="0" cy="32" r="1.3" fill="#e2e8f0" fill-opacity="0.096"/><circle cx="32" cy="32" r="1.3" fill="#e2e8f0" fill-opacity="0.096"/></pattern>
+    <clipPath id="hc"><rect width="1200" height="96" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#hc)">
+    <rect width="1200" height="96" fill="url(#hb)"/>
+    <rect x="760" width="440" height="96" fill="url(#hk)"/>
+        <rect y="92" width="1200" height="4" fill="url(#hl)"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" values="0 62 48;90 62 48;90 62 48;180 62 48" keyTimes="0;.25;.75;1" dur="8s" repeatCount="indefinite"/>
+    <rect x="49" y="35" width="26" height="26" rx="4.9" transform="rotate(45 62 48)" fill="none" stroke="#818cf8" stroke-width="2.4"/><circle cx="62" cy="48" r="3.6" fill="#38bdf8"/><circle cx="62" cy="22.7" r="2.1" fill="#e2e8f0" fill-opacity=".8"/><circle cx="87.3" cy="48" r="2.1" fill="#e2e8f0" fill-opacity=".8"/><circle cx="62" cy="73.3" r="2.1" fill="#e2e8f0" fill-opacity=".8"/><circle cx="36.7" cy="48" r="2.1" fill="#e2e8f0" fill-opacity=".8"/>
+  </g>
+  <text x="116" y="61" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono',monospace" font-size="20" font-weight="700" fill="#7dd3fc">04</text>
+  <text x="156" y="62" font-family="'Segoe UI','Inter',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="36" font-weight="800" fill="#e2e8f0" letter-spacing="-.5">Featured Work</text>
+  <text x="1160" y="58" text-anchor="end" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono',monospace" font-size="18" fill="#94a3b8">// things I've shipped</text>
+  <rect x=".75" y=".75" width="1198.5" height="94.5" rx="21.25" fill="none" stroke="#38bdf8" stroke-opacity=".28" stroke-width="1.5"/>
+</svg>
