@@ -3,12 +3,24 @@
 </p>
 
 <p align="center">
-<a href="https://linkedin.com/in/deepaksriramk1904"><img src="https://img.shields.io/badge/LinkedIn-10224a?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNGNjOWZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTYgOGE2IDYgMCAwIDEgNiA2djdoLTR2LTdhMiAyIDAgMCAwLTItMiAyIDIgMCAwIDAtMiAydjdoLTR2LTdhNiA2IDAgMCAxIDYtNnoiLz48cmVjdCB4PSIyIiB5PSI5IiB3aWR0aD0iNCIgaGVpZ2h0PSIxMiIvPjxjaXJjbGUgY3g9IjQiIGN5PSI0IiByPSIyIi8%2BPC9zdmc%2B" alt="LinkedIn"></a>
-<a href="https://github.com/Deepaksriramk"><img src="https://img.shields.io/badge/GitHub-10224a?style=for-the-badge&logo=github&logoColor=4cc9ff" alt="GitHub"></a>
-<a href="https://leetcode.com/u/Deepaksriram/"><img src="https://img.shields.io/badge/LeetCode-10224a?style=for-the-badge&logo=leetcode&logoColor=4cc9ff" alt="LeetCode"></a>
-<a href="https://www.hackerrank.com/profile/sriram934596"><img src="https://img.shields.io/badge/HackerRank-10224a?style=for-the-badge&logo=hackerrank&logoColor=4cc9ff" alt="HackerRank"></a>
-<a href="https://x.com/SriRamKD1904"><img src="https://img.shields.io/badge/X-10224a?style=for-the-badge&logo=x&logoColor=4cc9ff" alt="X"></a>
-<a href="mailto:sriram934596@gmail.com"><img src="https://img.shields.io/badge/Email-10224a?style=for-the-badge&logo=gmail&logoColor=4cc9ff" alt="Email"></a>
+  <b>I build apps that ship.</b><br>
+  <sub>Two apps live on Google Play, built with React, Node.js and PostgreSQL.</sub><br>
+  <b>Open to internships</b>
+</p>
+
+<p align="center">
+<a href="https://linkedin.com/in/deepaksriramk1904"><img src="https://img.shields.io/badge/LinkedIn-0d0e14?style=for-the-badge&logo=linkedin&logoColor=ff5a1f" alt="LinkedIn"></a>
+<a href="https://github.com/Deepaksriramk"><img src="https://img.shields.io/badge/GitHub-0d0e14?style=for-the-badge&logo=github&logoColor=ff5a1f" alt="GitHub"></a>
+<a href="https://leetcode.com/u/Deepaksriram/"><img src="https://img.shields.io/badge/LeetCode-0d0e14?style=for-the-badge&logo=leetcode&logoColor=ff5a1f" alt="LeetCode"></a>
+<a href="https://www.hackerrank.com/profile/sriram934596"><img src="https://img.shields.io/badge/HackerRank-0d0e14?style=for-the-badge&logo=hackerrank&logoColor=ff5a1f" alt="HackerRank"></a>
+<a href="https://x.com/SriRamKD1904"><img src="https://img.shields.io/badge/X-0d0e14?style=for-the-badge&logo=x&logoColor=ff5a1f" alt="X"></a>
+<a href="mailto:sriram934596@gmail.com"><img src="https://img.shields.io/badge/Email-0d0e14?style=for-the-badge&logo=gmail&logoColor=ff5a1f" alt="Email"></a>
+</p>
+
+<p align="center">
+  <b>2</b> apps on Google Play &nbsp;·&nbsp;
+  <b>1</b> live internship product &nbsp;·&nbsp;
+  <b>4</b> projects shipped or built
 </p>
 
 <img src="assets/divider.svg" width="100%" alt="">
@@ -18,13 +30,13 @@
 <img src="assets/headers/01-about.svg" width="100%" alt="01 · About Me">
 
 <p align="center">
-Passionate B.Tech IT student with a strong foundation in <b>Full Stack Web Development</b>.<br>
-I love building innovative, scalable solutions that solve real-world problems.<br>
-Always learning, constantly growing, and open to exciting collaborations!
+Full stack and mobile developer based in Erode, Tamil Nadu.<br>
+I turn real workflows into reliable products across React, React Native, Node.js and PostgreSQL.<br>
+Currently building, learning and open to internship opportunities.
 </p>
 
 <p align="center">
-<img src="assets/profile.svg" width="100%" alt="deepaksriram.ts: name Deepaksriram K; role Full Stack Developer; location Erode, Tamil Nadu, India; education B.Tech Information Technology at Nandha Engineering College; experience Software Developer Intern at iGen Services and Solutions (May–Aug 2026); stack TypeScript, React, React Native, Expo, Node.js, Express, PostgreSQL, MySQL; learning Advanced DSA, Flutter; open to internships, collaborative projects and learning opportunities; goal: ship impactful projects and keep a clean academic record.">
+<img src="assets/profile.svg" width="100%" alt="Deepaksriram K profile: full stack and mobile developer; location Erode, Tamil Nadu, India; B.Tech Information Technology at Nandha Engineering College; Software Developer Intern at iGen Services and Solutions; working with React, React Native, Expo, Node.js, Express and PostgreSQL; learning Flutter and advanced DSA.">
 </p>
 
 <br>
@@ -32,27 +44,27 @@ Always learning, constantly growing, and open to exciting collaborations!
 <table align="center">
   <tr>
     <td align="center" width="25%" valign="top">
-      <h3>🌐</h3>
       <b>Full Stack Web</b><br>
       <sub>End-to-end apps with React, Node.js and databases. Responsive, interactive UIs.</sub>
     </td>
     <td align="center" width="25%" valign="top">
-      <h3>🧠</h3>
       <b>Data Structures &amp; Algorithms</b><br>
       <sub>Solving complex problems with optimized solutions.</sub>
     </td>
     <td align="center" width="25%" valign="top">
-      <h3>🗄️</h3>
       <b>SQL &amp; Database Design</b><br>
       <sub>Efficient data modeling and query optimization.</sub>
     </td>
     <td align="center" width="25%" valign="top">
-      <h3>📱</h3>
       <b>Mobile Development</b><br>
       <sub>Shipping Android and iOS apps with React Native, Expo and Capacitor.</sub>
     </td>
   </tr>
 </table>
+
+  <p align="center">
+    <sub><b>Proof</b> · Software Developer Intern · 2 apps on Google Play · B.Tech IT · CGPA 8.6</sub>
+  </p>
 
 <br>
 
@@ -62,7 +74,7 @@ Always learning, constantly growing, and open to exciting collaborations!
 <tr>
 <td width="30%" valign="top">
 
-#### 💼 Software Developer Intern
+#### Software Developer Intern
 **iGen Services and Solutions Pvt. Ltd.**
 
 <sub>May – Aug 2026 · Erode, Tamil Nadu</sub>
@@ -70,7 +82,7 @@ Always learning, constantly growing, and open to exciting collaborations!
 <img src="https://skillicons.dev/icons?i=react,ts,vite,materialui,nodejs,express,postgres&perline=4" alt="React, TypeScript, Vite, Material UI, Node.js, Express, PostgreSQL"><br>
 <sub>+ Framer Motion · JWT auth · Google Drive</sub>
 
-<a href="https://ta.igenss.com/login"><img src="https://img.shields.io/badge/Live%20App-10224a?style=for-the-badge&logo=googlechrome&logoColor=4cc9ff" alt="Open the iGEN Talent Acquisition app"></a>
+<a href="https://ta.igenss.com/login"><img src="https://img.shields.io/badge/Live%20App-0d0e14?style=for-the-badge&logo=googlechrome&logoColor=ff5a1f" alt="Open the iGEN Talent Acquisition app"></a>
 
 </td>
 <td valign="top">
@@ -91,7 +103,7 @@ Always learning, constantly growing, and open to exciting collaborations!
 <tr>
 <td width="30%" valign="top">
 
-#### 🎓 B.Tech, Information Technology
+#### B.Tech, Information Technology
 **Nandha Engineering College**
 
 <sub>Present · Erode, Tamil Nadu</sub>
@@ -99,7 +111,7 @@ Always learning, constantly growing, and open to exciting collaborations!
 </td>
 <td valign="top">
 
-Currently pursuing a B.Tech in Information Technology.
+Pre-final year. CGPA: <b>8.6</b>.
 
 </td>
 </tr>
@@ -113,11 +125,13 @@ Currently pursuing a B.Tech in Information Technology.
 
 | Area | Technologies |
 |:--|:--|
-| **Frontend** | <img src="https://skillicons.dev/icons?i=react,ts,js,vite,tailwind,materialui,html,css&perline=8" alt="React, TypeScript, JavaScript, Vite, Tailwind CSS, Material UI, HTML, CSS"> |
-| **Mobile** | <img src="https://skillicons.dev/icons?i=react,androidstudio&perline=2" alt="React Native, Android"><br><sub>React Native · Expo · Capacitor</sub> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,python,java,c&perline=5" alt="Node.js, Express, Python, Java, C"> |
-| **Databases** | <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&perline=3" alt="MySQL, PostgreSQL, MongoDB"> |
-| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,pycharm,eclipse,netlify&perline=8" alt="Git, GitHub, VS Code, Figma, Postman, PyCharm, Eclipse, Netlify"><img src="assets/render.svg" width="56" height="48" alt="Render"> |
+| **AI / ML** | Computer vision · Ultralytics YOLO · OpenCV · LLMs · RAG · LangChain · ChromaDB |
+| **Languages** | Python · Java · SQL · JavaScript · TypeScript |
+| **Frontend** | React · React Native · Expo · Capacitor · Vite · Tailwind CSS · Material UI |
+| **Backend** | Node.js · Express · NestJS · FastAPI |
+| **Databases** | PostgreSQL · MySQL · Redis · MongoDB |
+| **Tools** | Git · GitHub · VS Code · Figma · Postman · Render · Netlify |
+| **Learning** | Flutter · Advanced DSA |
 
 </div>
 
@@ -131,13 +145,14 @@ Currently pursuing a B.Tech in Information Technology.
 <tr>
 <td width="30%" valign="top">
 
-#### 🏥 SAAI Physiotherapy Clinic App
+#### SAAI Physiotherapy Clinic
 **Clinic management · Android + Web**
+**Role: Solo full stack developer**
 
 <img src="https://skillicons.dev/icons?i=react,ts,vite,tailwind,androidstudio,nodejs,express,postgres&perline=4" alt="React, TypeScript, Vite, Tailwind CSS, Android, Node.js, Express, PostgreSQL"><br>
 <sub>+ Capacitor (Android) · PDF reports</sub>
 
-<a href="https://play.google.com/store/apps/details?id=com.saai.physiotherapy"><img src="https://img.shields.io/badge/Google%20Play-10224a?style=for-the-badge&logo=googleplay&logoColor=4cc9ff" alt="Get SAAI Physiotherapy on Google Play"></a>
+<a href="https://play.google.com/store/apps/details?id=com.saai.physiotherapy"><img src="https://img.shields.io/badge/Google%20Play-0d0e14?style=for-the-badge&logo=googleplay&logoColor=ff5a1f" alt="Get SAAI Physiotherapy on Google Play"></a>
 
 </td>
 <td valign="top">
@@ -159,23 +174,25 @@ A mobile-first clinic management app for SAAI Physiotherapy, built mainly for An
 <tr>
 <td width="30%" valign="top">
 
-#### 📚 Vinaa
+#### Vinaa
 **Exam prep · Android + iOS**
+**Role: Solo full stack developer**
 
 <img src="https://skillicons.dev/icons?i=react,ts,nodejs,express,postgres&perline=5" alt="React Native, TypeScript, Node.js, Express, PostgreSQL"><br>
-<sub>+ React Native · Expo Router · TanStack Query · Zustand</sub>
+<sub>+ React Native · Expo Router · TanStack Query · Zustand · Redis</sub>
 
-<a href="https://play.google.com/store/apps/details?id=com.greenink.vinaa"><img src="https://img.shields.io/badge/Google%20Play-10224a?style=for-the-badge&logo=googleplay&logoColor=4cc9ff" alt="Get Vinaa on Google Play"></a>
+<a href="https://play.google.com/store/apps/details?id=com.greenink.vinaa"><img src="https://img.shields.io/badge/Google%20Play-0d0e14?style=for-the-badge&logo=googleplay&logoColor=ff5a1f" alt="Get Vinaa on Google Play"></a>
 
 </td>
 <td valign="top">
 
-A mobile exam-prep app for competitive and TET aspirants.
+A mobile exam-prep app for TNPSC, TNUSRB and TRB aspirants.
 
 **For students**
-- MCQ and fill-in-the-blank tests, with an error book for reviewing mistakes
-- Study plans and revision schedules
-- Rank and test analytics
+- MCQ and fill-in-the-blank tests
+- Error Vault for reviewing mistakes
+- Spaced revision scheduler and study plans
+- Rank and test analytics, leaderboards
 - Current affairs and learning games
 - In-app purchase of courses and test bundles
 
@@ -192,7 +209,7 @@ A mobile exam-prep app for competitive and TET aspirants.
 <tr>
 <td width="33%" valign="top">
 
-#### 🗺️ Wandr
+#### Wandr
 **Travel Destination Explorer**
 
 <img src="https://skillicons.dev/icons?i=react,express,mysql&perline=3" alt="React, Express, MySQL"><br>
@@ -207,32 +224,33 @@ A mobile exam-prep app for competitive and TET aspirants.
 </td>
 <td width="33%" valign="top">
 
-#### ♻️ YOLOv8 Waste Detection
+#### AI Waste Detection
 **Detection and Quantification System**
 
 <img src="https://skillicons.dev/icons?i=python&perline=1" alt="Python"><br>
 <sub>+ YOLOv8 · OpenCV · Computer Vision</sub>
 
-- Real-time waste detection
-- Quantification across pollution scenarios
-- Simulation results
+- Detects plastic, paper/cardboard and metal in images and videos
+- Draws bounding boxes and counts detections
+- Estimates the covered area and grades pollution as Low, Medium or High
+- Team of four, built with a full written report
 
-**Impact:** implemented an advanced ML model for environmental monitoring
+**Stack:** Python · Ultralytics YOLO · OpenCV
 
 </td>
 <td width="33%" valign="top">
 
-#### ✨ Portfolio Website
-**Personal brand site**
+#### iGEN Talent Acquisition
+**Recruitment and placement system**
 
-<img src="https://skillicons.dev/icons?i=nextjs,ts,tailwind&perline=3" alt="Next.js, TypeScript, Tailwind CSS"><br>
-<sub>+ Framer Motion</sub>
+<img src="https://skillicons.dev/icons?i=react,ts,vite,nodejs,express,postgres&perline=3" alt="React, TypeScript, Vite, Node.js, Express, PostgreSQL"><br>
+<sub>+ Material UI · Excel · PDF reports</sub>
 
-- Glassmorphism design and smooth animations
-- Dark mode
-- ATS-optimized resume
+- Candidate tracking from first contact to joining
+- Client pipelines, interview scheduling and dashboards
+- Notes, notifications, history timelines and global search
 
-**Showcase:** professional personal brand with modern web technologies
+<a href="https://ta.igenss.com/login">Open live app →</a>
 
 </td>
 </tr>
@@ -243,7 +261,7 @@ A mobile exam-prep app for competitive and TET aspirants.
 <img src="assets/headers/05-activity.svg" width="100%" alt="05 · Coding Activity">
 
 <p align="center">
-  <a href="https://leetcode.com/u/Deepaksriram/"><img src="https://leetcard.jacoblin.cool/Deepaksriram?font=Space%20Grotesk&ext=contest&colors=10224a,1d3b7a,f1f5f9,b4c2d6,4cc9ff,67e8f9,4cc9ff,8b9cff" alt="LeetCode: contest rating, highest rating, ranking, and contest rating history with important dates" width="48%"></a>
+  <a href="https://leetcode.com/u/Deepaksriram/"><img src="https://leetcard.jacoblin.cool/Deepaksriram?font=Bricolage%20Grotesk&ext=contest&colors=0d0e14,151722,ecebf5,9a9aa8,ff5a1f,ff8a63,ff5a1f,ff8a63" alt="LeetCode: contest rating, highest rating, ranking, and contest rating history with important dates" width="48%"></a>
 </p>
 
 <p align="center">
@@ -261,11 +279,12 @@ A mobile exam-prep app for competitive and TET aspirants.
 <img src="assets/headers/06-connect.svg" width="100%" alt="06 · Let's Connect">
 
 <p align="center">
-  <a href="https://github.com/Deepaksriramk/Deepaksriramk/raw/main/Deepaksriram.pdf"><img src="https://img.shields.io/badge/Download%20Resume-10224a?style=for-the-badge&logo=readme&logoColor=4cc9ff" alt="Download resume (PDF)"></a>
+  <a href="https://github.com/Deepaksriramk/Deepaksriramk/raw/main/Deepaksriram.pdf"><img src="https://img.shields.io/badge/Download%20Resume-0d0e14?style=for-the-badge&logo=readme&logoColor=ff5a1f" alt="Download resume (PDF)"></a>
+  <a href="https://linkedin.com/in/deepaksriramk1904"><img src="https://img.shields.io/badge/LinkedIn-0d0e14?style=for-the-badge&logo=linkedin&logoColor=ff5a1f" alt="LinkedIn"></a>
 </p>
 
 <p align="center">
-  <a href="mailto:sriram934596@gmail.com"><img src="https://img.shields.io/badge/LET'S%20BUILD%20TOGETHER-sriram934596%40gmail.com-10224a?style=for-the-badge&logo=gmail&logoColor=4cc9ff" alt="Email Deepaksriram K"></a>
+  <a href="mailto:sriram934596@gmail.com"><img src="https://img.shields.io/badge/LET'S%20BUILD%20TOGETHER-sriram934596%40gmail.com-0d0e14?style=for-the-badge&logo=gmail&logoColor=ff5a1f" alt="Email Deepaksriram K"></a>
 </p>
 
 <img src="assets/divider.svg" width="100%" alt="">
