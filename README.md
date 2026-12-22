@@ -167,21 +167,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Deepaksriramk"><img height="170" src="https://github-readme-stats.vercel.app/api?username=Deepaksriramk&show_icons=true&hide=stars&icon_color=C4B8FF&ring_color=3FB950&custom_title=GitHub%20overview&bg_color=0D0C12&title_color=F5F3FB&text_color=A6A1B8&border_color=2A2539&border_radius=16" alt="GitHub overview: commits, pull requests, issues and contributions for Deepaksriramk"></a>
-  <a href="https://github.com/Deepaksriramk?tab=repositories"><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Deepaksriramk&layout=compact&langs_count=8&custom_title=Most-used%20languages&bg_color=0D0C12&title_color=F5F3FB&text_color=A6A1B8&border_color=2A2539&border_radius=16" alt="Most-used languages across my public repositories"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Deepaksriramk"><img height="170" src="https://streak-stats.demolab.com?user=Deepaksriramk&background=0D0C12&border=2A2539&stroke=2A2539&ring=3FB950&fire=3FB950&currStreakNum=F5F3FB&sideNums=F5F3FB&currStreakLabel=C4B8FF&sideLabels=A6A1B8&dates=6F6A85&border_radius=16" alt="Total contributions, current streak and longest streak for Deepaksriramk"></a>
-</p>
-
-<p align="center">
   <a href="https://leetcode.com/u/Deepaksriram/"><img width="420" src="https://leetcard.jacoblin.cool/Deepaksriram?font=Inter&ext=contest&colors=0D0C12,16141F,F5F3FB,A6A1B8,C4B8FF,8F80E8,3FB950,26A641" alt="LeetCode: problems solved, contest rating and contest history for Deepaksriram"></a>
 </p>
 
 <p align="center">
-  <sub>Live cards from <a href="https://github.com/anuraghazra/github-readme-stats">github-readme-stats</a>, <a href="https://github.com/DenverCoder1/github-readme-streak-stats">streak-stats</a> and <a href="https://github.com/JacobLinCool/LeetCode-Stats-Card">LeetCode-Stats-Card</a>.</sub><br>
-  <sub>If one doesn't load, the same numbers are on my <a href="https://github.com/Deepaksriramk">GitHub</a> and <a href="https://leetcode.com/u/Deepaksriram/">LeetCode</a> profiles.</sub>
+  <sub>LeetCode card from <a href="https://github.com/JacobLinCool/LeetCode-Stats-Card">LeetCode-Stats-Card</a>. If it doesn't load, see my <a href="https://leetcode.com/u/Deepaksriram/">LeetCode profile</a>.</sub>
 </p>
 
 <br>

@@ -181,16 +181,15 @@ def build(grid, cols, total, theme):
     legend_x = w - MARGIN - 34 - 5 * (CELL + 3) + 3
     legend = "".join(f'<rect x="{legend_x + k * (CELL + 3)}" y="{footer_y - 10}" width="{CELL}" height="{CELL}" rx="3" fill="{t["cells"][k]}"/>' for k in range(5))
     font = "'Inter','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif"
-    title = f"{total} contributions in the last year"
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-labelledby="t">
-<title id="t">Contribution snake: {title}. The snake grows by one segment for each of the {days} active days it eats.</title>
+<title id="t">Contribution snake. It grows by one segment for every active day it eats.</title>
 <style>{''.join(css)}</style>
 <rect x=".5" y=".5" width="{w - 1}" height="{h - 1}" rx="14" fill="{t['bg']}" stroke="{t['border']}"/>
 <svg x="0" y="0" width="{w}" height="{h}" overflow="hidden">
 {''.join(cell_svg)}
 <g>{''.join(seg_svg)}</g>
 </svg>
-<text x="{MARGIN}" y="{footer_y}" font-family="{font}" font-size="12" fill="{t['text']}"><tspan fill="{t['strong']}" font-weight="700">{total}</tspan> contributions in the last year · the snake grows with every active day</text>
+<text x="{MARGIN}" y="{footer_y}" font-family="{font}" font-size="12" fill="{t['text']}">The snake grows with every active day it eats</text>
 <text x="{legend_x - 8}" y="{footer_y}" font-family="{font}" font-size="11" fill="{t['text']}" text-anchor="end">Less</text>
 {legend}
 <text x="{w - MARGIN}" y="{footer_y}" font-family="{font}" font-size="11" fill="{t['text']}" text-anchor="end">More</text>
