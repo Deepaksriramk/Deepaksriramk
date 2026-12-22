@@ -21,13 +21,12 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
-      - name: Generate contribution snake SVGs
-        uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=%236e5bd6&color_dots=%23ebedf0,%239be9a8,%2340c463,%2330a14e,%23216e39&color_background=%23ffffff
-            dist/github-contribution-grid-snake-dark.svg?color_snake=%23c4b8ff&color_dots=%2316141f,%230e4429,%23006d32,%2326a641,%2339d353&color_background=%230b0a10
+      - uses: actions/checkout@v4
+
+      # A snake that grows one segment for every active day it eats.
+      # Writes the same two files the README already points at.
+      - name: Generate growing contribution snake SVGs
+        run: python3 .github/scripts/growing_snake.py --user "${{ github.repository_owner }}" --out dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Deepaksriram K, Full-Stack Developer and Mobile Application Developer. Building digital experiences that solve real problems. I build web and mobile applications with a focus on performance, usability, and meaningful solutions. Two apps live on Google Play. Open to internships.">
+  <img src="assets/hero.svg" width="100%" alt="Illustrated avatar of Deepaksriram K beside the name. Full-Stack Developer and Mobile Application Developer. Building digital experiences that solve real problems. I build web and mobile applications with a focus on performance, usability, and meaningful solutions. Two apps live on Google Play. Open to internships.">
 </p>
 
 <p align="center">
@@ -32,7 +32,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/profile.svg" width="100%" alt="About card with an illustrated avatar of Deepaksriram K. Full-stack and mobile application developer. B.Tech Information Technology at Nandha Engineering College, pre-final year, CGPA 8.6. Based in Erode, Tamil Nadu, India. Software Developer Intern at iGen Services and Solutions. Shipped Vinaa and SAAI Physiotherapy on Google Play. Learning Flutter and advanced DSA. Open to internships and collaborative projects.">
+  <img src="assets/profile.svg" width="100%" alt="About card styled as a terminal. Full-stack and mobile developer. B.Tech Information Technology at Nandha Engineering College, pre-final year, CGPA 8.6. Based in Erode, Tamil Nadu, India. Software Developer Intern at iGen Services and Solutions. Learning Flutter and advanced DSA. Open to internships and collaborations. Projects: Vinaa and SAAI Physiotherapy (live on Google Play), iGEN Talent Acquisition (live on the web), portfolio (live on Vercel), ResumeIQ (AI, RAG) and AI waste detection (YOLOv8).">
 </p>
 
 <br>
@@ -161,7 +161,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Deepaksriramk/Deepaksriramk/output/github-contribution-grid-snake-dark.svg?v=7">
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deepaksriramk/Deepaksriramk/output/github-contribution-grid-snake.svg?v=7">
-      <img src="https://raw.githubusercontent.com/Deepaksriramk/Deepaksriramk/output/github-contribution-grid-snake-dark.svg?v=7" width="100%" alt="Contribution snake: my GitHub contribution graph for the past year, regenerated daily by a GitHub Action">
+      <img src="https://raw.githubusercontent.com/Deepaksriramk/Deepaksriramk/output/github-contribution-grid-snake-dark.svg?v=7" width="100%" alt="Contribution snake: my GitHub contribution graph for the past year. The snake grows one segment for every active day it eats. Regenerated daily by a GitHub Action.">
     </picture>
   </a>
 </p>
