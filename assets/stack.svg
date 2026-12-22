@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 480" width="1200" height="480" role="img" aria-labelledby="t d">
+<title id="t">Tech stack</title>
+<desc id="d">Technologies grouped by area. Languages: TypeScript, JavaScript, Python, Java, SQL; Frontend: React, Next.js, Vite, Tailwind CSS, Material UI, HTML, CSS; Mobile: React Native, Expo, Expo Router, Capacitor, TanStack Query, Zustand; Backend: Node.js, Express, NestJS, FastAPI, JWT auth; Databases: PostgreSQL, MySQL, Redis, MongoDB, ChromaDB; AI / ML: YOLOv8, OpenCV, LangChain, RAG; Tools &amp; Platforms: Git, GitHub, VS Code, Figma, Postman, Render, Netlify, Vercel; Currently learning: Flutter, Advanced DSA.</desc>
+<style>
+.s{font-family:'Inter','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif}.m{font-family:'JetBrains Mono','SF Mono','Cascadia Code',Consolas,Menlo,'DejaVu Sans Mono',monospace}
+.b{font-weight:700}.sb{font-weight:600}.xb{font-weight:800}
+</style>
+<defs>
+<linearGradient id="kbg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#0b0a10"/><stop offset=".55" stop-color="#0f0d16"/><stop offset="1" stop-color="#141120"/>
+</linearGradient>
+<radialGradient id="kg1" cx="0.85" cy="0.0" r=".55">
+  <stop offset="0" stop-color="#6d5bd0" stop-opacity=".28"/><stop offset="1" stop-color="#6d5bd0" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="kg2" cx="0.0" cy="1.0" r=".6">
+  <stop offset="0" stop-color="#2A2539" stop-opacity=".9"/><stop offset="1" stop-color="#2A2539" stop-opacity="0"/>
+</radialGradient>
+<pattern id="kdots" width="24" height="24" patternUnits="userSpaceOnUse">
+  <circle cx="12" cy="12" r="1.1" fill="#ffffff" fill-opacity=".09"/>
+</pattern>
+<radialGradient id="kfade" cx="0.85" cy="0.0" r=".75">
+  <stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+</radialGradient>
+<mask id="km"><rect width="1200" height="480" fill="url(#kfade)"/></mask>
+<clipPath id="kc"><rect width="1200" height="480" rx="22"/></clipPath></defs>
+<g clip-path="url(#kc)">
+  <rect width="1200" height="480" fill="url(#kbg)"/>
+  <rect width="1200" height="480" fill="url(#kg2)"/>
+  <rect width="1200" height="480" fill="url(#kg1)"/>
+  <rect width="1200" height="480" fill="url(#kdots)" mask="url(#km)"/>
+</g>
+<rect x=".75" y=".75" width="1198.5" height="478.5" rx="22" fill="none" stroke="#2A2539" stroke-width="1.5"/>
+<text x="40" y="46" class="m sb" font-size="12" fill="#c4b8ff" letter-spacing="2">WHAT I BUILD WITH</text>
+<text x="1160" y="46" class="m" font-size="12" fill="#a6a1b8" text-anchor="end">also used</text>
+<rect x="1061.2" y="35" width="26" height="16" rx="8" fill="#16141f" stroke="#3b3452"/>
+<text x="1041.2" y="46" class="m" font-size="12" fill="#c4b8ff" text-anchor="end">used most</text>
+<rect x="942.4" y="35" width="26" height="16" rx="8" fill="#2A2539" stroke="#7d6fd0"/>
+<rect x="36.0" y="74" width="268.5" height="178" rx="16" fill="#13111c" fill-opacity=".85" stroke="#2f2943" stroke-opacity="1"/>
+<text x="56" y="104" class="m b" font-size="11" fill="#6f6a85">01</text>
+<text x="82" y="105" class="s b" font-size="17" fill="#f5f3fb">Languages</text>
+<rect x="56" y="124" width="94.0" height="26" rx="13" fill="#2A2539" stroke="#5b4fa3"/>
+<text x="103" y="141.32" class="m" font-size="12" fill="#c4b8ff" text-anchor="middle">TypeScript</text>
+<rect x="157" y="124" width="94.0" height="26" rx="13" fill="#2A2539" stroke="#5b4fa3"/>
+<text x="204" y="141.32" class="m" font-size="12" fill="#c4b8ff" text-anchor="middle">JavaScript</text>
+<rect x="56" y="158" width="65.2" height="26" rx="13" fill="#16141f" stroke="#2f2943"/>
+<text x="88.6" y="175.32" class="m" font-size="12" fill="#d9d5e8" text-anchor="middle">Python</text>
+<rect x="128.2" y="158" width="50.8" height="26" rx="13" fill="#16141f" stroke="#2f2943"/>
+<text x="153.6" y="175.32" class="m" font-size="12" fill="#d9d5e8" text-anchor="middle">Java</text>
+<rect x="186" y="158" width="43.6" height="26" rx="13" fill="#16141f" stroke="#2f2943"/>
+<text x="207.8" y="175.32" class="m" font-size="12" fill="#d9d5e8" text-anchor="middle">SQL</text>
+<rect x="322.5" y="74" width="268.5" height="178" rx="16" fill="#13111c" fill-opacity=".85" stroke="#2f2943" stroke-opacity="1"/>
+<text x="342.5" y="104" class="m b" font-size="11" fill="#6f6a85">02</text>
+<text x="368.5" y="105" class="s b" font-size="17" fill="#f5f3fb">Frontend</text>
+<rect x="342.5" y="124" width="58.0" height="26" rx="13" fill="#2A2539" stroke="#5b4fa3"/>
+<text x="371.5" y="141.32" class="m" font-size="12" fill="#c4b8ff" text-anchor="middle">React</text>
+<rect x="407.5" y="124" width="72.4" height="26" rx="13" fill="#16141f" stroke="#2f2943"/>
+<text x="443.7" y="141.32" class="m" font-size="12" fill="#d9d5e8" text-anchor="middle">Next.js</text>
+<rect x="486.9" y="124" width="50.8" height="26" rx="13" fill="#16141f" stroke="#2f2943"/>
+<text x="512.3" y="141.32" class="m" font-size="12" fill="#d9d5e8" text-anchor="middle">Vite</text>
+<rect x="342.5" y="158" width="108.4" height="26" rx="13" fill="#16141f" stroke="#2f2943"/>
+<text x="396.7" y="175.32" class="m" font-size="12" fill="#d9d5e8" text-anchor="middle">Tailwind CSS</text>
+<rect x="457.9" y="158" width="101.2" height="26" rx="13" fill="#16141f" stroke="#2f2943"/>
+<text x="508.5" y="175.32" class="m" font-size="12" fill="#d9d5e8" text-anchor="middle">Material UI</text>
+<rect x="342.5" y="192" width="50.8" height="26" rx="13" fill="#16141f" stroke="#2f2943"/>
+<text x="367.9" y="209.32" class="m" font-size="12" fill="#d9d5e8" text-anchor="middle">HTML</text>
+<rect x="400.3" y="192" width="43.6" height="26" rx="13" fill="#16141f" stroke="#2f2943"/>
+<text x="422.1" y="209.32" class="m" font-size="12" fill="#d9d5e8" text-anchor="middle">CSS</text>
+<rect x="609.0" y="74" width="268.5" height="178" rx="16" fill="#13111c" fill-opacity=".85" stroke="#2f2943" stroke-opacity="1"/>
+<text x="629" y="104" class="m b" font-size="11" fill="#6f6a85">03</text>
+<text x="655" y="105" class="s b" font-size="17" fill="#f5f3fb">Mobile</text>
+<rect x="629" y="124" width="108.4" height="26" rx="13" fill="#2A2539" stroke="#5b4fa3"/>
+<text x="683.2" y="141.32" class="m" font-size="12" fill="#c4b8ff" text-anchor="middle">React Native</text>
+<rect x="744.4" y="124" width="50.8" height="26" rx="13" fill="#2A2539" stroke="#5b4fa3"/>
+<text x="769.8" y="141.32" class="m" font-size="12" fill="#c4b8ff" text-anchor="middle">Expo</text>
+<rect x="629" y="158" width="101.2" height="26" rx="13" fill="#16141f" stroke="#2f2943"/>
+<text x="679.6" y="175.32" class="m" font-size="12" fill="#d9d5e8" text-anchor="middle">Expo Router</text>
+<rect x="737.2" y="158" width="86.8" height="26" rx="13" fill="#16141f" stroke="#2f2943"/>
+<text x="780.6" y="175.32" class="m" font-size="12" fill="#d9d5e8" text-anchor="middle">Capacitor</text>
+<rect x="629" y="192" width="122.8" height="26" rx="13" fill="#16141f" stroke="#2f2943"/>
+<text x="690.4" y="209.32" class="m" font-size="12" fill="#d9d5e8" text-anchor="middle">TanStack Query</text>
+<rect x="758.8" y="192" width="72.4" height="26" rx="13" fill="#16141f" stroke="#2f2943"/>
+<text x="795" y="209.32" class="m" font-size="12" fill="#d9d5e8" text-anchor="middle">Zustand</text>
+<rect x="895.5" y="74" width="268.5" height="178" rx="16" fill="#13111c" fill-opacity=".85" stroke="#2f2943" stroke-opacity="1"/>
+<text x="915.5" y="104" class="m b" font-size="11" fill="#6f6a85">04</text>
+<text x="941.5" y="105" class="s b" font-size="17" fill="#f5f3fb">Backend</text>
+<rect x="915.5" y="124" width="72.4" height="26" rx="13" fill="#2A2539" stroke="#5b4fa3"/>
+<text x="951.7" y="141.32" class="m" font-size="12" fill="#c4b8ff" text-anchor="middle">Node.js</text>
+<rect x="994.9" y="124" width="72.4" height="26" rx="13" fill="#2A2539" stroke="#5b4fa3"/>
+<text x="1031.1" y="141.32" class="m" font-size="12" fill="#c4b8ff" text-anchor="middle">Express</text>
+<rect x="1074.3" y="124" width="65.2" height="26" rx="13" fill="#16141f" stroke="#2f2943"/>
+<text x="1106.9" y="141.32" class="m" font-size="12" fill="#d9d5e8" text-anchor="middle">NestJS</text>
+<rect x="915.5" y="158" width="72.4" height="26" rx="13" fill="#16141f" stroke="#2f2943"/>
+<text x="951.7" y="175.32" class="m" font-size="12" fill="#d9d5e8" text-anchor="middle">FastAPI</text>
+<rect x="994.9" y="158" width="79.6" height="26" rx="13" fill="#16141f" stroke="#2f2943"/>
+<text x="1034.7" y="175.32" class="m" font-size="12" fill="#d9d5e8" text-anchor="middle">JWT auth</text>
+<rect x="36.0" y="270" width="268.5" height="178" rx="16" fill="#13111c" fill-opacity=".85" stroke="#2f2943" stroke-opacity="1"/>
+<text x="56" y="300" class="m b" font-size="11" fill="#6f6a85">05</text>
+<text x="82" y="301" class="s b" font-size="17" fill="#f5f3fb">Databases</text>
+<rect x="56" y="320" width="94.0" height="26" rx="13" fill="#2A2539" stroke="#5b4fa3"/>
+<text x="103" y="337.32" class="m" font-size="12" fill="#c4b8ff" text-anchor="middle">PostgreSQL</text>
+<rect x="157" y="320" width="58.0" height="26" rx="13" fill="#16141f" stroke="#2f2943"/>
+<text x="186" y="337.32" class="m" font-size="12" fill="#d9d5e8" text-anchor="middle">MySQL</text>
+<rect x="222" y="320" width="58.0" height="26" rx="13" fill="#16141f" stroke="#2f2943"/>
+<text x="251" y="337.32" class="m" font-size="12" fill="#d9d5e8" text-anchor="middle">Redis</text>
+<rect x="56" y="354" width="72.4" height="26" rx="13" fill="#16141f" stroke="#2f2943"/>
+<text x="92.2" y="371.32" class="m" font-size="12" fill="#d9d5e8" text-anchor="middle">MongoDB</text>
+<rect x="135.4" y="354" width="79.6" height="26" rx="13" fill="#16141f" stroke="#2f2943"/>
+<text x="175.2" y="371.32" class="m" font-size="12" fill="#d9d5e8" text-anchor="middle">ChromaDB</text>
+<rect x="322.5" y="270" width="268.5" height="178" rx="16" fill="#13111c" fill-opacity=".85" stroke="#2f2943" stroke-opacity="1"/>
+<text x="342.5" y="300" class="m b" font-size="11" fill="#6f6a85">06</text>
+<text x="368.5" y="301" class="s b" font-size="17" fill="#f5f3fb">AI / ML</text>
+<rect x="342.5" y="320" width="65.2" height="26" rx="13" fill="#16141f" stroke="#2f2943"/>
+<text x="375.1" y="337.32" class="m" font-size="12" fill="#d9d5e8" text-anchor="middle">YOLOv8</text>
+<rect x="414.7" y="320" width="65.2" height="26" rx="13" fill="#16141f" stroke="#2f2943"/>
+<text x="447.3" y="337.32" class="m" font-size="12" fill="#d9d5e8" text-anchor="middle">OpenCV</text>
+<rect x="342.5" y="354" width="86.8" height="26" rx="13" fill="#16141f" stroke="#2f2943"/>
+<text x="385.9" y="371.32" class="m" font-size="12" fill="#d9d5e8" text-anchor="middle">LangChain</text>
+<rect x="436.3" y="354" width="43.6" height="26" rx="13" fill="#16141f" stroke="#2f2943"/>
+<text x="458.1" y="371.32" class="m" font-size="12" fill="#d9d5e8" text-anchor="middle">RAG</text>
+<rect x="609.0" y="270" width="268.5" height="178" rx="16" fill="#13111c" fill-opacity=".85" stroke="#2f2943" stroke-opacity="1"/>
+<text x="629" y="300" class="m b" font-size="11" fill="#6f6a85">07</text>
+<text x="655" y="301" class="s b" font-size="17" fill="#f5f3fb">Tools &amp; Platforms</text>
+<rect x="629" y="320" width="43.6" height="26" rx="13" fill="#16141f" stroke="#2f2943"/>
+<text x="650.8" y="337.32" class="m" font-size="12" fill="#d9d5e8" text-anchor="middle">Git</text>
+<rect x="679.6" y="320" width="65.2" height="26" rx="13" fill="#16141f" stroke="#2f2943"/>
+<text x="712.2" y="337.32" class="m" font-size="12" fill="#d9d5e8" text-anchor="middle">GitHub</text>
+<rect x="751.8" y="320" width="72.4" height="26" rx="13" fill="#16141f" stroke="#2f2943"/>
+<text x="788" y="337.32" class="m" font-size="12" fill="#d9d5e8" text-anchor="middle">VS Code</text>
+<rect x="629" y="354" width="58.0" height="26" rx="13" fill="#16141f" stroke="#2f2943"/>
+<text x="658" y="371.32" class="m" font-size="12" fill="#d9d5e8" text-anchor="middle">Figma</text>
+<rect x="694" y="354" width="72.4" height="26" rx="13" fill="#16141f" stroke="#2f2943"/>
+<text x="730.2" y="371.32" class="m" font-size="12" fill="#d9d5e8" text-anchor="middle">Postman</text>
+<rect x="773.4" y="354" width="65.2" height="26" rx="13" fill="#16141f" stroke="#2f2943"/>
+<text x="806" y="371.32" class="m" font-size="12" fill="#d9d5e8" text-anchor="middle">Render</text>
+<rect x="629" y="388" width="72.4" height="26" rx="13" fill="#16141f" stroke="#2f2943"/>
+<text x="665.2" y="405.32" class="m" font-size="12" fill="#d9d5e8" text-anchor="middle">Netlify</text>
+<rect x="708.4" y="388" width="65.2" height="26" rx="13" fill="#16141f" stroke="#2f2943"/>
+<text x="741" y="405.32" class="m" font-size="12" fill="#d9d5e8" text-anchor="middle">Vercel</text>
+<rect x="895.5" y="270" width="268.5" height="178" rx="16" fill="#13111c" fill-opacity=".85" stroke="#8f80e8" stroke-opacity="0.6" stroke-dasharray="5 5"/>
+<text x="915.5" y="300" class="m b" font-size="11" fill="#6f6a85">08</text>
+<text x="941.5" y="301" class="s b" font-size="17" fill="#f5f3fb">Currently learning</text>
+<rect x="915.5" y="320" width="72.4" height="26" rx="13" fill="#16141f" stroke="#2f2943"/>
+<text x="951.7" y="337.32" class="m" font-size="12" fill="#d9d5e8" text-anchor="middle">Flutter</text>
+<rect x="994.9" y="320" width="108.4" height="26" rx="13" fill="#16141f" stroke="#2f2943"/>
+<text x="1049.1" y="337.32" class="m" font-size="12" fill="#d9d5e8" text-anchor="middle">Advanced DSA</text>
+</svg>

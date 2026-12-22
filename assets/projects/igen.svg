@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 420" width="600" height="420" role="img" aria-labelledby="t d">
+<title id="t">iGEN Talent Acquisition</title>
+<desc id="d">iGEN Talent Acquisition, an internship product, live on the web. Recruitment and placement system with candidate pipelines, interview scheduling, dashboards and reports. Stack: React, TypeScript, Node.js, PostgreSQL.</desc>
+<style>
+.s{font-family:'Inter','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif}.m{font-family:'JetBrains Mono','SF Mono','Cascadia Code',Consolas,Menlo,'DejaVu Sans Mono',monospace}
+.b{font-weight:700}.sb{font-weight:600}.xb{font-weight:800}
+</style>
+<defs>
+<linearGradient id="qbg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#0b0a10"/><stop offset=".55" stop-color="#0f0d16"/><stop offset="1" stop-color="#141120"/>
+</linearGradient>
+<radialGradient id="qg1" cx="0.5" cy="0.25" r=".55">
+  <stop offset="0" stop-color="#6d5bd0" stop-opacity=".28"/><stop offset="1" stop-color="#6d5bd0" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="qg2" cx="1.0" cy="1.0" r=".6">
+  <stop offset="0" stop-color="#2A2539" stop-opacity=".9"/><stop offset="1" stop-color="#2A2539" stop-opacity="0"/>
+</radialGradient>
+<pattern id="qdots" width="24" height="24" patternUnits="userSpaceOnUse">
+  <circle cx="12" cy="12" r="1.1" fill="#ffffff" fill-opacity=".09"/>
+</pattern>
+<radialGradient id="qfade" cx="0.5" cy="0.25" r=".75">
+  <stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+</radialGradient>
+<mask id="qm"><rect width="600" height="420" fill="url(#qfade)"/></mask>
+<clipPath id="qc"><rect width="600" height="420" rx="22"/></clipPath></defs>
+<g clip-path="url(#qc)">
+  <rect width="600" height="420" fill="url(#qbg)"/>
+  <rect width="600" height="420" fill="url(#qg2)"/>
+  <rect width="600" height="420" fill="url(#qg1)"/>
+  <rect width="600" height="420" fill="url(#qdots)" mask="url(#qm)"/>
+</g>
+<rect x=".75" y=".75" width="598.5" height="418.5" rx="22" fill="none" stroke="#2A2539" stroke-width="1.5"/>
+<path d="M24 236H576" stroke="#2f2943" stroke-width="1"/>
+<rect x="24" y="22" width="552" height="196" rx="14" fill="#12101b" stroke="#2f2943" stroke-width="1.5"/>
+<path d="M24 52H576" stroke="#2f2943" stroke-width="1.5"/>
+<circle cx="44" cy="37.0" r="4.5" fill="#3b3452"/>
+<circle cx="60" cy="37.0" r="4.5" fill="#3b3452"/>
+<circle cx="76" cy="37.0" r="4.5" fill="#8f80e8"/>
+<text x="300" y="41" class="m" font-size="11.5" fill="#6f6a85" text-anchor="middle">ta.igenss.com · pipeline</text>
+<rect x="44" y="66" width="120" height="140" rx="10" fill="#100e17" stroke="#2f2943"/>
+<text x="56" y="85" class="m b" font-size="9" fill="#6f6a85" letter-spacing="1">SOURCED</text>
+<circle cx="148" cy="82" r="3.5" fill="#8f80e8"/>
+<rect x="52" y="96" width="104" height="30" rx="7" fill="#1e1a2a" stroke="#2f2943"/>
+<circle cx="66" cy="111" r="7" fill="#2A2539" stroke="#4a4168"/>
+<rect x="79" y="105" width="58" height="5" rx="2.5" fill="#4a4363" fill-opacity="1"/>
+<rect x="79" y="114" width="36" height="4" rx="2" fill="#34304a" fill-opacity="1"/>
+<rect x="52" y="132" width="104" height="30" rx="7" fill="#1e1a2a" stroke="#2f2943"/>
+<circle cx="66" cy="147" r="7" fill="#2A2539" stroke="#4a4168"/>
+<rect x="79" y="141" width="50" height="5" rx="2.5" fill="#4a4363" fill-opacity="1"/>
+<rect x="79" y="150" width="36" height="4" rx="2" fill="#34304a" fill-opacity="1"/>
+<rect x="52" y="168" width="104" height="30" rx="7" fill="#1e1a2a" stroke="#2f2943"/>
+<circle cx="66" cy="183" r="7" fill="#2A2539" stroke="#4a4168"/>
+<rect x="79" y="177" width="42" height="5" rx="2.5" fill="#4a4363" fill-opacity="1"/>
+<rect x="79" y="186" width="36" height="4" rx="2" fill="#34304a" fill-opacity="1"/>
+<rect x="176" y="66" width="120" height="140" rx="10" fill="#100e17" stroke="#2f2943"/>
+<text x="188" y="85" class="m b" font-size="9" fill="#6f6a85" letter-spacing="1">INTERVIEW</text>
+<circle cx="280" cy="82" r="3.5" fill="#8f80e8"/>
+<rect x="184" y="96" width="104" height="30" rx="7" fill="#1e1a2a" stroke="#2f2943"/>
+<circle cx="198" cy="111" r="7" fill="#2A2539" stroke="#4a4168"/>
+<rect x="211" y="105" width="58" height="5" rx="2.5" fill="#4a4363" fill-opacity="1"/>
+<rect x="211" y="114" width="36" height="4" rx="2" fill="#34304a" fill-opacity="1"/>
+<rect x="184" y="132" width="104" height="30" rx="7" fill="#1e1a2a" stroke="#2f2943"/>
+<circle cx="198" cy="147" r="7" fill="#2A2539" stroke="#4a4168"/>
+<rect x="211" y="141" width="50" height="5" rx="2.5" fill="#4a4363" fill-opacity="1"/>
+<rect x="211" y="150" width="36" height="4" rx="2" fill="#34304a" fill-opacity="1"/>
+<rect x="308" y="66" width="120" height="140" rx="10" fill="#100e17" stroke="#2f2943"/>
+<text x="320" y="85" class="m b" font-size="9" fill="#6f6a85" letter-spacing="1">OFFER</text>
+<circle cx="412" cy="82" r="3.5" fill="#8f80e8"/>
+<rect x="316" y="96" width="104" height="30" rx="7" fill="#1e1a2a" stroke="#2f2943"/>
+<circle cx="330" cy="111" r="7" fill="#2A2539" stroke="#4a4168"/>
+<rect x="343" y="105" width="58" height="5" rx="2.5" fill="#4a4363" fill-opacity="1"/>
+<rect x="343" y="114" width="36" height="4" rx="2" fill="#34304a" fill-opacity="1"/>
+<rect x="440" y="66" width="120" height="140" rx="10" fill="#100e17" stroke="#2f2943"/>
+<text x="452" y="85" class="m b" font-size="9" fill="#6f6a85" letter-spacing="1">JOINED</text>
+<circle cx="544" cy="82" r="3.5" fill="#3fb950"/>
+<rect x="448" y="96" width="104" height="30" rx="7" fill="#1e1a2a" stroke="#2f2943"/>
+<circle cx="462" cy="111" r="7" fill="#2A2539" stroke="#4a4168"/>
+<rect x="475" y="105" width="58" height="5" rx="2.5" fill="#4a4363" fill-opacity="1"/>
+<rect x="475" y="114" width="36" height="4" rx="2" fill="#34304a" fill-opacity="1"/>
+<rect x="448" y="132" width="104" height="30" rx="7" fill="#1e1a2a" stroke="#2f2943"/>
+<circle cx="462" cy="147" r="7" fill="#2A2539" stroke="#4a4168"/>
+<rect x="475" y="141" width="50" height="5" rx="2.5" fill="#4a4363" fill-opacity="1"/>
+<rect x="475" y="150" width="36" height="4" rx="2" fill="#34304a" fill-opacity="1"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 0;132 -36;132 -36;132 -36" keyTimes="0;.35;.55;.9;1" dur="6s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;1;1;0" keyTimes="0;.35;.55;.92;1" dur="6s" repeatCount="indefinite"/><rect x="184" y="168" width="104" height="30" rx="7" fill="#2A2539" stroke="#c4b8ff"/><circle cx="198" cy="183" r="7" fill="#c4b8ff"/><rect x="211" y="177" width="56" height="5" rx="2.5" fill="#c4b8ff" fill-opacity="1"/><rect x="211" y="186" width="36" height="4" rx="2" fill="#8f80e8" fill-opacity="1"/></g>
+<text x="32" y="270" class="m sb" font-size="11.5" fill="#c4b8ff" letter-spacing="1.4">INTERNSHIP PRODUCT · WEB · LIVE</text>
+<text x="30" y="306" class="s xb" font-size="29" fill="#f5f3fb" letter-spacing="-.6">iGEN Talent Acquisition</text>
+<text x="32" y="336" class="s" font-size="16" fill="#a6a1b8">Recruitment and placement system: candidate</text>
+<text x="32" y="359" class="s" font-size="16" fill="#a6a1b8">pipelines, interviews, dashboards and reports.</text>
+<rect x="32" y="380" width="62.0" height="26" rx="13" fill="#2A2539" stroke="#5b4fa3"/>
+<text x="63" y="397.32" class="m" font-size="12" fill="#c4b8ff" text-anchor="middle">React</text>
+<rect x="102" y="380" width="98.0" height="26" rx="13" fill="#16141f" stroke="#2f2943"/>
+<text x="151" y="397.32" class="m" font-size="12" fill="#d9d5e8" text-anchor="middle">TypeScript</text>
+<rect x="208" y="380" width="76.4" height="26" rx="13" fill="#2A2539" stroke="#5b4fa3"/>
+<text x="246.2" y="397.32" class="m" font-size="12" fill="#c4b8ff" text-anchor="middle">Node.js</text>
+<rect x="292.4" y="380" width="98.0" height="26" rx="13" fill="#2A2539" stroke="#5b4fa3"/>
+<text x="341.4" y="397.32" class="m" font-size="12" fill="#c4b8ff" text-anchor="middle">PostgreSQL</text>
+</svg>

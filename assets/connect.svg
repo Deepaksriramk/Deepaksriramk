@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="t d">
+<title id="t">Let's connect</title>
+<desc id="d">Let's build something together. Open to internships, collaborative projects and learning opportunities. Email: sriram934596@gmail.com.</desc>
+<style>
+.s{font-family:'Inter','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif}.m{font-family:'JetBrains Mono','SF Mono','Cascadia Code',Consolas,Menlo,'DejaVu Sans Mono',monospace}
+.b{font-weight:700}.sb{font-weight:600}.xb{font-weight:800}
+</style>
+<defs>
+<linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#0b0a10"/><stop offset=".55" stop-color="#0f0d16"/><stop offset="1" stop-color="#141120"/>
+</linearGradient>
+<radialGradient id="cg1" cx="0.5" cy="0.0" r=".55">
+  <stop offset="0" stop-color="#6d5bd0" stop-opacity=".28"/><stop offset="1" stop-color="#6d5bd0" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="cg2" cx="0.5" cy="1.2" r=".6">
+  <stop offset="0" stop-color="#2A2539" stop-opacity=".9"/><stop offset="1" stop-color="#2A2539" stop-opacity="0"/>
+</radialGradient>
+<pattern id="cdots" width="24" height="24" patternUnits="userSpaceOnUse">
+  <circle cx="12" cy="12" r="1.1" fill="#ffffff" fill-opacity=".09"/>
+</pattern>
+<radialGradient id="cfade" cx="0.5" cy="0.0" r=".75">
+  <stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+</radialGradient>
+<mask id="cm"><rect width="1200" height="300" fill="url(#cfade)"/></mask>
+<clipPath id="cc"><rect width="1200" height="300" rx="24"/></clipPath><linearGradient id="cacc" gradientUnits="userSpaceOnUse" x1="460" y1="0" x2="760" y2="0" spreadMethod="reflect">
+  <stop offset="0" stop-color="#c4b8ff"/><stop offset=".5" stop-color="#e9e4ff"/><stop offset="1" stop-color="#8f80e8"/>
+  <animateTransform attributeName="gradientTransform" type="translate" values="0 0;300 0;0 0" dur="10s" repeatCount="indefinite"/></linearGradient></defs>
+<g clip-path="url(#cc)">
+  <rect width="1200" height="300" fill="url(#cbg)"/>
+  <rect width="1200" height="300" fill="url(#cg2)"/>
+  <rect width="1200" height="300" fill="url(#cg1)"/>
+  <rect width="1200" height="300" fill="url(#cdots)" mask="url(#cm)"/>
+</g>
+<rect x=".75" y=".75" width="1198.5" height="298.5" rx="24" fill="none" stroke="#2A2539" stroke-width="1.5"/>
+<circle cx="110" cy="90" r="2" fill="#f5f3fb" fill-opacity=".22"/>
+<circle cx="140" cy="90" r="2" fill="#f5f3fb" fill-opacity=".22"/>
+<circle cx="170" cy="90" r="2" fill="#f5f3fb" fill-opacity=".22"/>
+<circle cx="110" cy="120" r="2" fill="#f5f3fb" fill-opacity=".22"/>
+<circle cx="140" cy="120" r="2" fill="#f5f3fb" fill-opacity=".22"/>
+<circle cx="170" cy="120" r="2" fill="#f5f3fb" fill-opacity=".22"/>
+<circle cx="110" cy="150" r="2" fill="#f5f3fb" fill-opacity=".22"/>
+<circle cx="140" cy="150" r="2" fill="#f5f3fb" fill-opacity=".22"/>
+<circle cx="170" cy="150" r="2" fill="#f5f3fb" fill-opacity=".22"/>
+<circle cx="110" cy="180" r="2" fill="#f5f3fb" fill-opacity=".22"/>
+<circle cx="140" cy="180" r="2" fill="#f5f3fb" fill-opacity=".22"/>
+<circle cx="170" cy="180" r="2" fill="#f5f3fb" fill-opacity=".22"/>
+<path d="M110 75q45 0 45 30t-45 30q-45 0 -45 30t45 30q45 0 45 30" fill="none" stroke="#8f80e8" stroke-opacity=".5" stroke-width="1.6" stroke-dasharray="6 6"><animate attributeName="stroke-dashoffset" values="0;-48" dur="3s" repeatCount="indefinite"/></path>
+<circle cx="1090" cy="90" r="2" fill="#f5f3fb" fill-opacity=".22"/>
+<circle cx="1060" cy="90" r="2" fill="#f5f3fb" fill-opacity=".22"/>
+<circle cx="1030" cy="90" r="2" fill="#f5f3fb" fill-opacity=".22"/>
+<circle cx="1090" cy="120" r="2" fill="#f5f3fb" fill-opacity=".22"/>
+<circle cx="1060" cy="120" r="2" fill="#f5f3fb" fill-opacity=".22"/>
+<circle cx="1030" cy="120" r="2" fill="#f5f3fb" fill-opacity=".22"/>
+<circle cx="1090" cy="150" r="2" fill="#f5f3fb" fill-opacity=".22"/>
+<circle cx="1060" cy="150" r="2" fill="#f5f3fb" fill-opacity=".22"/>
+<circle cx="1030" cy="150" r="2" fill="#f5f3fb" fill-opacity=".22"/>
+<circle cx="1090" cy="180" r="2" fill="#f5f3fb" fill-opacity=".22"/>
+<circle cx="1060" cy="180" r="2" fill="#f5f3fb" fill-opacity=".22"/>
+<circle cx="1030" cy="180" r="2" fill="#f5f3fb" fill-opacity=".22"/>
+<path d="M1090 75q-45 0 -45 30t45 30q45 0 45 30t-45 30q-45 0 -45 30" fill="none" stroke="#8f80e8" stroke-opacity=".5" stroke-width="1.6" stroke-dasharray="6 6"><animate attributeName="stroke-dashoffset" values="0;-48" dur="3s" repeatCount="indefinite"/></path>
+<text x="600" y="70" class="m sb" font-size="12.5" fill="#c4b8ff" text-anchor="middle" letter-spacing="2">OPEN TO INTERNSHIPS · COLLABORATIONS · LEARNING</text>
+<text x="600" y="134" class="s xb" font-size="46" fill="#f5f3fb" text-anchor="middle" letter-spacing="-1">Let&#39;s build something <tspan fill="url(#cacc)">together.</tspan></text>
+<text x="600" y="174" class="s" font-size="18" fill="#a6a1b8" text-anchor="middle">Have a role, a project or an idea? I reply to every message.</text>
+<rect x="461.4" y="206" width="277.2" height="48" rx="24" fill="#2A2539" stroke="#5b4fa3"/>
+<g transform="translate(483.4 220) scale(.83)"><rect x="2" y="4.5" width="20" height="15" rx="3" fill="none" stroke="#c4b8ff" stroke-width="2"/><path d="M3 6.5l9 6.5 9-6.5" fill="none" stroke="#c4b8ff" stroke-width="2" stroke-linejoin="round"/></g>
+<text x="511.4" y="235.5" class="m" font-size="16" fill="#f5f3fb">sriram934596@gmail.com</text>
+</svg>

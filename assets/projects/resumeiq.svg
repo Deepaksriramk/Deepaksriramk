@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 420" width="600" height="420" role="img" aria-labelledby="t d">
+<title id="t">ResumeIQ</title>
+<desc id="d">ResumeIQ, an AI career assistant. A retrieval-augmented chat assistant that answers questions about a resume, plus an on-demand resume analyzer. Stack: FastAPI, LangChain, ChromaDB, Groq or OpenAI, React, TypeScript.</desc>
+<style>
+.s{font-family:'Inter','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif}.m{font-family:'JetBrains Mono','SF Mono','Cascadia Code',Consolas,Menlo,'DejaVu Sans Mono',monospace}
+.b{font-weight:700}.sb{font-weight:600}.xb{font-weight:800}
+</style>
+<defs>
+<linearGradient id="qbg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#0b0a10"/><stop offset=".55" stop-color="#0f0d16"/><stop offset="1" stop-color="#141120"/>
+</linearGradient>
+<radialGradient id="qg1" cx="0.5" cy="0.25" r=".55">
+  <stop offset="0" stop-color="#6d5bd0" stop-opacity=".28"/><stop offset="1" stop-color="#6d5bd0" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="qg2" cx="1.0" cy="1.0" r=".6">
+  <stop offset="0" stop-color="#2A2539" stop-opacity=".9"/><stop offset="1" stop-color="#2A2539" stop-opacity="0"/>
+</radialGradient>
+<pattern id="qdots" width="24" height="24" patternUnits="userSpaceOnUse">
+  <circle cx="12" cy="12" r="1.1" fill="#ffffff" fill-opacity=".09"/>
+</pattern>
+<radialGradient id="qfade" cx="0.5" cy="0.25" r=".75">
+  <stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+</radialGradient>
+<mask id="qm"><rect width="600" height="420" fill="url(#qfade)"/></mask>
+<clipPath id="qc"><rect width="600" height="420" rx="22"/></clipPath></defs>
+<g clip-path="url(#qc)">
+  <rect width="600" height="420" fill="url(#qbg)"/>
+  <rect width="600" height="420" fill="url(#qg2)"/>
+  <rect width="600" height="420" fill="url(#qg1)"/>
+  <rect width="600" height="420" fill="url(#qdots)" mask="url(#qm)"/>
+</g>
+<rect x=".75" y=".75" width="598.5" height="418.5" rx="22" fill="none" stroke="#2A2539" stroke-width="1.5"/>
+<path d="M24 236H576" stroke="#2f2943" stroke-width="1"/>
+<rect x="24" y="22" width="330" height="196" rx="14" fill="#12101b" stroke="#2f2943" stroke-width="1.5"/>
+<path d="M24 52H354" stroke="#2f2943" stroke-width="1.5"/>
+<circle cx="44" cy="37.0" r="4.5" fill="#3b3452"/>
+<circle cx="60" cy="37.0" r="4.5" fill="#3b3452"/>
+<circle cx="76" cy="37.0" r="4.5" fill="#8f80e8"/>
+<text x="189" y="41" class="m" font-size="11.5" fill="#6f6a85" text-anchor="middle">ResumeIQ · chat</text>
+<rect x="150" y="66" width="188" height="30" rx="12" fill="#2A2539" stroke="#4a4168"/>
+<text x="244" y="85" class="s sb" font-size="10.5" fill="#c4b8ff" text-anchor="middle">Summarize this resume</text>
+<rect x="40" y="108" width="236" height="66" rx="12" fill="#1e1a2a" stroke="#2f2943"/>
+<rect x="54" y="122" width="200" height="6" rx="3" fill="#4a4363" fill-opacity="1"/>
+<rect x="54" y="135" width="176" height="6" rx="3" fill="#4a4363" fill-opacity="1"/>
+<rect x="54" y="148" width="120" height="6" rx="3" fill="#4a4363" fill-opacity="1"/>
+<rect x="54" y="180" width="104" height="18" rx="9" fill="#3fb950" fill-opacity=".12" stroke="#3fb950" stroke-opacity=".5"/>
+<text x="106" y="192.5" class="m" font-size="8.5" fill="#56d364" text-anchor="middle">↳ resume.pdf</text>
+<circle cx="300" cy="190" r="3.5" fill="#c4b8ff"><animate attributeName="opacity" values=".2;1;.2" dur="1.2s" begin="0.0s" repeatCount="indefinite"/></circle>
+<circle cx="312" cy="190" r="3.5" fill="#c4b8ff"><animate attributeName="opacity" values=".2;1;.2" dur="1.2s" begin="0.2s" repeatCount="indefinite"/></circle>
+<circle cx="324" cy="190" r="3.5" fill="#c4b8ff"><animate attributeName="opacity" values=".2;1;.2" dur="1.2s" begin="0.4s" repeatCount="indefinite"/></circle>
+<rect x="368" y="22" width="208" height="196" rx="14" fill="#100e17" stroke="#2f2943" stroke-width="1.5"/>
+<text x="384" y="44" class="m b" font-size="8.5" fill="#6f6a85">CHROMADB · VECTORS</text>
+<circle cx="445" cy="82" r="2.3" fill="#5b5378"/>
+<circle cx="501" cy="71" r="2.3" fill="#5b5378"/>
+<circle cx="481" cy="113" r="3.2" fill="#3fb950"/>
+<circle cx="400" cy="134" r="2.3" fill="#5b5378"/>
+<circle cx="396" cy="123" r="2.3" fill="#5b5378"/>
+<circle cx="402" cy="73" r="2.3" fill="#5b5378"/>
+<circle cx="462" cy="180" r="2.3" fill="#5b5378"/>
+<circle cx="411" cy="92" r="2.3" fill="#5b5378"/>
+<circle cx="497" cy="197" r="2.3" fill="#5b5378"/>
+<circle cx="488" cy="118" r="3.2" fill="#3fb950"/>
+<circle cx="556" cy="67" r="2.3" fill="#5b5378"/>
+<circle cx="536" cy="102" r="2.3" fill="#5b5378"/>
+<circle cx="415" cy="77" r="2.3" fill="#5b5378"/>
+<circle cx="442" cy="178" r="2.3" fill="#5b5378"/>
+<circle cx="421" cy="144" r="2.3" fill="#5b5378"/>
+<circle cx="499" cy="114" r="2.3" fill="#5b5378"/>
+<circle cx="483" cy="69" r="2.3" fill="#5b5378"/>
+<circle cx="400" cy="90" r="2.3" fill="#5b5378"/>
+<circle cx="506" cy="122" r="2.3" fill="#5b5378"/>
+<circle cx="443" cy="145" r="2.3" fill="#5b5378"/>
+<circle cx="467" cy="103" r="3.2" fill="#3fb950"/>
+<circle cx="525" cy="161" r="2.3" fill="#5b5378"/>
+<circle cx="431" cy="143" r="2.3" fill="#5b5378"/>
+<circle cx="479" cy="187" r="2.3" fill="#5b5378"/>
+<circle cx="514" cy="102" r="2.3" fill="#5b5378"/>
+<circle cx="557" cy="77" r="2.3" fill="#5b5378"/>
+<path d="M470 132L481 113" stroke="#3fb950" stroke-width="1.3" stroke-dasharray="3 3" opacity=".9"><animate attributeName="opacity" values=".9;.9;0;0;.9;.9" keyTimes="0;.6;.65;0.70;0.74;1" dur="5s" repeatCount="indefinite"/></path>
+<path d="M470 132L488 118" stroke="#3fb950" stroke-width="1.3" stroke-dasharray="3 3" opacity=".9"><animate attributeName="opacity" values=".9;.9;0;0;.9;.9" keyTimes="0;.6;.65;0.78;0.82;1" dur="5s" repeatCount="indefinite"/></path>
+<path d="M470 132L467 103" stroke="#3fb950" stroke-width="1.3" stroke-dasharray="3 3" opacity=".9"><animate attributeName="opacity" values=".9;.9;0;0;.9;.9" keyTimes="0;.6;.65;0.86;0.90;1" dur="5s" repeatCount="indefinite"/></path>
+<circle cx="470" cy="132" r="12" fill="#c4b8ff" fill-opacity=".18"><animate attributeName="r" values="8;16;8" dur="2.5s" repeatCount="indefinite"/></circle>
+<circle cx="470" cy="132" r="5" fill="#c4b8ff"/>
+<text x="32" y="270" class="m sb" font-size="11.5" fill="#c4b8ff" letter-spacing="1.4">AI · RAG · FULL STACK</text>
+<text x="30" y="306" class="s xb" font-size="29" fill="#f5f3fb" letter-spacing="-.6">ResumeIQ</text>
+<text x="32" y="336" class="s" font-size="16" fill="#a6a1b8">AI career assistant that answers questions</text>
+<text x="32" y="359" class="s" font-size="16" fill="#a6a1b8">about a resume and analyzes it on demand.</text>
+<rect x="32" y="380" width="76.4" height="26" rx="13" fill="#2A2539" stroke="#5b4fa3"/>
+<text x="70.2" y="397.32" class="m" font-size="12" fill="#c4b8ff" text-anchor="middle">FastAPI</text>
+<rect x="116.4" y="380" width="90.8" height="26" rx="13" fill="#16141f" stroke="#2f2943"/>
+<text x="161.8" y="397.32" class="m" font-size="12" fill="#d9d5e8" text-anchor="middle">LangChain</text>
+<rect x="215.2" y="380" width="83.6" height="26" rx="13" fill="#16141f" stroke="#2f2943"/>
+<text x="257" y="397.32" class="m" font-size="12" fill="#d9d5e8" text-anchor="middle">ChromaDB</text>
+<rect x="306.8" y="380" width="62.0" height="26" rx="13" fill="#2A2539" stroke="#5b4fa3"/>
+<text x="337.8" y="397.32" class="m" font-size="12" fill="#c4b8ff" text-anchor="middle">React</text>
+<rect x="376.8" y="380" width="98.0" height="26" rx="13" fill="#16141f" stroke="#2f2943"/>
+<text x="425.8" y="397.32" class="m" font-size="12" fill="#d9d5e8" text-anchor="middle">TypeScript</text>
+</svg>
